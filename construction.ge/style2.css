@@ -1,0 +1,422 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--black:#101112;--panel:#191b1d;--orange:#f47721;--cream:#f1f0ed;--muted:#a5a5a2}
+html{scroll-behavior:smooth}
+body{font-family:"Fira GO",Arial,sans-serif;background:var(--black);color:#fff}
+a{color:inherit;text-decoration:none}
+.site-header{height:88px;padding:0 7.2%;display:flex;align-items:center;justify-content:space-between;background:#111213;position:relative;z-index:5;border-bottom:1px solid #ffffff12}
+.brand{display:flex;align-items:center;flex:0 0 auto}.brand img{display:block;width:clamp(160px,16vw,220px);height:auto}
+.footer-brand span{color:var(--orange)}
+.nav{display:flex;gap:34px;color:#c8c8c5;font-size:13px}.nav a{transition:.2s}.nav a:hover,.nav .active{color:var(--orange)}
+.header-cta{font-size:12px;border:1px solid #555;padding:13px 17px}.header-cta b{color:var(--orange);margin-left:14px}.menu-toggle{display:none;background:none;color:white;border:0;font-size:25px}
+.hero{min-height:590px;position:relative;display:flex;align-items:center;padding:70px 10%;overflow:hidden;background:#17191a}
+.hero-image{position:absolute;inset:0;background-image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85');background-position:center 54%;background-size:cover;opacity:.56}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,#101112 0%,#101112e8 35%,#10111255 75%,#10111280 100%),linear-gradient(0deg,#101112 0%,transparent 35%)}
+.hero-content{position:relative;max-width:620px}.eyebrow{font-size:10px;letter-spacing:2.3px;text-transform:uppercase;color:#c6c5c1;display:flex;align-items:center;gap:12px}.eyebrow span{width:27px;height:2px;background:var(--orange);display:inline-block}.hero h1{font-size:clamp(42px,6vw,76px);line-height:1.12;letter-spacing:-2px;margin:27px 0 20px;font-weight:800}.hero h1 em,h2 em{font-style:normal;color:var(--orange)}.hero-content>p{max-width:440px;color:#c2c2bf;line-height:1.9;font-size:14px;margin-bottom:32px}
+.orange-button{display:inline-flex;align-items:center;gap:35px;background:var(--orange);padding:17px 21px;color:#111;font-size:12px;font-weight:700;transition:.2s}.orange-button:hover{background:#ff9146;transform:translateY(-2px)}.orange-button span{font-size:18px}
+.hero-note{position:absolute;right:8%;bottom:48px;display:flex;align-items:center;gap:16px;color:#aaa;font-size:10px;letter-spacing:1px}.hero-note strong{color:var(--orange);font-size:13px}
+.services-section{background:var(--cream);color:#171819;padding:100px 8% 110px}.section-top{display:flex;align-items:end;justify-content:space-between;margin-bottom:45px}.eyebrow.dark{color:#6c6b68}.section-top h2{font-size:clamp(34px,4vw,53px);margin-top:17px;letter-spacing:-1.5px}.section-top h2 em{color:var(--orange)}.section-intro{max-width:340px;color:#777;font-size:13px;line-height:1.9;padding-bottom:5px}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.service-card{background:#fff;box-shadow:0 12px 35px #1616160a;transition:.25s}.service-card:hover{transform:translateY(-6px);box-shadow:0 18px 38px #16161618}.card-image{height:210px;position:relative;background-size:cover;background-position:center;filter:saturate(.78)}.card-image:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#1119,transparent 55%)}.card-image span{position:absolute;z-index:1;left:20px;bottom:15px;color:#fff;font-size:13px;font-weight:700}.img-build{background-image:url('https://images.unsplash.com/photo-1541976590-713941681591?auto=format&fit=crop&w=900&q=80')}.img-renovate{background-image:url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80')}.img-demolition{background-image:url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80')}
+.card-body{padding:24px 23px 25px}.card-body h3{font-size:18px;margin-bottom:12px}.card-body p{font-size:12px;line-height:1.9;color:#777;min-height:48px}.card-body a{display:inline-flex;gap:25px;align-items:center;margin-top:21px;color:#222;font-size:11px;font-weight:700;border-bottom:1px solid #ddd;padding-bottom:8px}.card-body a b{color:var(--orange);font-size:16px}
+.about-strip{padding:62px 8%;display:grid;grid-template-columns:160px 1fr auto;gap:30px;align-items:center;background:#1a1c1e}.about-number{color:#aaa;font-size:12px;letter-spacing:1px}.about-number span{color:var(--orange);margin:0 7px}.about-strip h2{font-size:28px;margin-bottom:10px}.about-strip p{font-size:12px;color:#aaa;line-height:1.8}.outline-button{border:1px solid #666;padding:15px 20px;font-size:11px;display:flex;gap:25px}.outline-button span{color:var(--orange)}
+.contact-section{padding:85px 10%;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(110deg,#111314,#202224)}.contact-section h2{font-size:clamp(36px,5vw,58px);line-height:1.15;margin-top:20px}footer{padding:32px 8%;display:flex;align-items:center;justify-content:space-between;border-top:1px solid #ffffff18;color:#777;font-size:10px;letter-spacing:1px}.footer-brand{color:#eee;font-weight:800;font-size:13px}footer small{font-size:9px}
+@media(max-width:900px){.site-header{padding:0 5%}.nav{gap:17px}.header-cta{display:none}.services-section{padding:75px 5%}.service-grid{grid-template-columns:repeat(2,1fr)}.hero{padding:70px 7%}.about-strip{padding:50px 6%;grid-template-columns:100px 1fr}.outline-button{grid-column:2;justify-self:start}}
+@media(max-width:620px){.site-header{height:72px}.brand img{width:min(50vw,190px)}.nav{display:none;position:absolute;top:72px;left:0;right:0;background:#17191a;padding:22px 7%;flex-direction:column;gap:20px;border-top:1px solid #333}.nav.open{display:flex}.menu-toggle{display:block}.hero{min-height:570px;padding:65px 7%}.hero-image{background-position:60% center}.hero-shade{background:linear-gradient(90deg,#101112ee,#10111299),linear-gradient(0deg,#101112 0%,transparent 70%)}.hero h1{font-size:48px}.hero-note{right:7%;bottom:25px}.section-top{display:block}.section-intro{margin-top:18px}.service-grid{grid-template-columns:1fr;gap:18px}.card-image{height:220px}.services-section{padding:65px 6% 75px}.about-strip{display:block;padding:45px 7%}.about-strip>div:nth-child(2){margin:22px 0}.contact-section{padding:65px 7%;display:block}.contact-section .orange-button{margin-top:28px}footer{padding:28px 7%;display:flex;flex-direction:column;gap:12px;text-align:center}}
+
+:root {
+    color-scheme: dark;
+    --black: #101010;
+    --panel: #191919;
+    --orange: #ff7900;
+    --cream: #f5f5f5;
+    --muted: #c4c4c4;
+}
+
+body {
+    min-width: 320px;
+    font-family: "Noto Sans Georgian", "Segoe UI", Arial, sans-serif;
+    background: var(--black);
+}
+
+.site-header {
+    min-height: 88px;
+    height: auto;
+    padding: 18px 3.2vw;
+    gap: clamp(20px, 3vw, 48px);
+    background: #101010;
+    border-bottom: 1px solid rgba(255, 255, 255, .12);
+}
+
+.brand img {
+    filter: drop-shadow(0 3px 12px rgba(0, 0, 0, .65));
+}
+
+.nav {
+    align-items: center;
+    justify-content: center;
+    gap: clamp(14px, 2vw, 30px);
+    color: #e8e8e8;
+    font-size: clamp(13px, 1.15vw, 16px);
+    font-weight: 700;
+}
+
+.nav a {
+    position: relative;
+    padding: 12px 0;
+    white-space: nowrap;
+    transition: color .2s ease;
+}
+
+.nav a:hover,
+.nav .active {
+    color: var(--orange);
+}
+
+.nav .active::after {
+    position: absolute;
+    right: 0;
+    bottom: 3px;
+    left: 0;
+    height: 2px;
+    background: var(--orange);
+    content: "";
+}
+
+.header-cta {
+    padding: 0 20px;
+    min-height: 46px;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    border: 1.5px solid var(--orange);
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: background-color .2s ease;
+}
+
+.header-cta:hover {
+    background: rgba(255, 121, 0, .16);
+}
+
+.header-cta b {
+    margin: 0;
+}
+
+.menu-toggle {
+    cursor: pointer;
+}
+
+.hero {
+    min-height: calc(100svh - 88px);
+    padding: 70px 3.2vw;
+    background: #101010;
+    isolation: isolate;
+}
+
+.hero-image {
+    z-index: -2;
+    background-image: url("./Stormy Modern House at Dusk.png");
+    background-position: center 48%;
+    opacity: 1;
+    transform: scale(1.015);
+}
+
+.hero-shade {
+    z-index: -1;
+    background:
+        linear-gradient(90deg, rgba(0, 0, 0, .9) 0%, rgba(0, 0, 0, .68) 37%, rgba(0, 0, 0, .16) 76%, rgba(0, 0, 0, .35) 100%),
+        linear-gradient(0deg, rgba(0, 0, 0, .78) 0%, transparent 32%, rgba(0, 0, 0, .35) 100%);
+}
+
+.hero-content {
+    width: min(660px, 70vw);
+    max-width: 660px;
+}
+
+.eyebrow {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: .04em;
+    text-transform: none;
+}
+
+.eyebrow span {
+    width: 40px;
+    height: 4px;
+}
+
+.hero h1 {
+    margin: 18px 0;
+    font-size: clamp(56px, 7vw, 88px);
+    font-weight: 900;
+    letter-spacing: -.045em;
+    text-shadow: 0 3px 18px rgba(0, 0, 0, .45);
+}
+
+.hero h1 em,
+h2 em {
+    color: var(--orange);
+}
+
+.hero-content > p {
+    margin-bottom: 30px;
+    color: #c6c6c6;
+    font-size: clamp(18px, 2vw, 24px);
+    font-weight: 700;
+}
+
+.orange-button {
+    min-height: 58px;
+    padding: 0 28px;
+    gap: 14px;
+    border: 1.5px solid var(--orange);
+    border-radius: 999px;
+    color: #17110b;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.orange-button:hover {
+    background: #ff922b;
+}
+
+.hero-note {
+    color: #e8e8e8;
+}
+
+.services-section {
+    padding: 90px 8% 100px;
+    background: #101010;
+    color: #f5f5f5;
+}
+
+.eyebrow.dark {
+    color: var(--muted);
+}
+
+.section-top h2 {
+    font-size: clamp(38px, 5vw, 64px);
+    font-weight: 900;
+    letter-spacing: -.04em;
+}
+
+.section-intro {
+    color: var(--muted);
+}
+
+.service-card {
+    overflow: hidden;
+    background: #191919;
+    border: 1px solid rgba(255, 255, 255, .1);
+    box-shadow: none;
+    transition: transform .2s ease, border-color .2s ease;
+}
+
+.service-card:hover {
+    border-color: rgba(255, 121, 0, .65);
+    box-shadow: none;
+}
+
+.card-image {
+    filter: saturate(.82);
+}
+
+.card-body h3 {
+    color: #f5f5f5;
+}
+
+.card-body p {
+    color: #c4c4c4;
+}
+
+.card-body a {
+    color: #f5f5f5;
+    border-color: rgba(255, 255, 255, .22);
+}
+
+.about-strip {
+    background: #191919;
+}
+
+.about-strip h2 {
+    font-size: clamp(28px, 3vw, 40px);
+    font-weight: 900;
+}
+
+.outline-button {
+    border: 1.5px solid var(--orange);
+    border-radius: 999px;
+    font-weight: 700;
+    transition: background-color .2s ease;
+}
+
+.outline-button:hover {
+    background: rgba(255, 121, 0, .16);
+}
+
+.contact-section {
+    background:
+        linear-gradient(90deg, rgba(0, 0, 0, .9), rgba(0, 0, 0, .62)),
+        url("./Stormy Modern House at Dusk.png") center 60% / cover no-repeat;
+}
+
+footer {
+    background: #101010;
+}
+
+@media (max-width: 900px) {
+    .site-header {
+        padding-right: 4vw;
+        padding-left: 4vw;
+    }
+
+    .nav {
+        gap: 14px;
+    }
+
+    .header-cta {
+        display: inline-flex;
+        padding: 0 14px;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 700px;
+        padding-right: 4vw;
+        padding-left: 4vw;
+    }
+
+    .services-section {
+        padding-right: 5%;
+        padding-left: 5%;
+    }
+}
+
+@media (max-width: 760px) {
+    .site-header {
+        position: relative;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        left: 0;
+        padding: 20px 7%;
+        align-items: stretch;
+        flex-direction: column;
+        gap: 14px;
+        background: #101010;
+        border-top: 1px solid #333;
+    }
+
+    .nav.open {
+        display: flex;
+    }
+
+    .nav a {
+        width: fit-content;
+    }
+
+    .header-cta {
+        margin-left: auto;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: 14px;
+    }
+
+    .hero {
+        min-height: 620px;
+    }
+}
+
+@media (max-width: 620px) {
+    .site-header {
+        min-height: 72px;
+        padding: 12px 20px;
+        flex-wrap: nowrap;
+        gap: 12px;
+    }
+
+    .brand img {
+        width: min(50vw, 190px);
+    }
+
+    .header-cta {
+        display: none;
+    }
+
+    .menu-toggle {
+        margin-left: 0;
+    }
+
+    .hero {
+        min-height: max(570px, calc(100svh - 72px));
+        padding: 65px 20px;
+    }
+
+    .hero-image {
+        background-position: 55% center;
+    }
+
+    .hero-shade {
+        background:
+            linear-gradient(90deg, rgba(0, 0, 0, .82), rgba(0, 0, 0, .38)),
+            linear-gradient(0deg, rgba(0, 0, 0, .86), transparent 58%, rgba(0, 0, 0, .35));
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: clamp(48px, 13vw, 68px);
+    }
+
+    .hero-content > p {
+        font-size: 18px;
+    }
+
+    .services-section {
+        padding: 65px 20px 75px;
+    }
+
+    .section-top h2 {
+        font-size: clamp(34px, 10vw, 48px);
+    }
+
+    .contact-section {
+        background-position: 55% center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+.img-bathroom {
+    background-image: url("https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80");
+}
+
+.footer-phone {
+    color: var(--orange);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0;
+}
+
+.footer-phone:hover {
+    color: #ff922b;
+}
